@@ -1,0 +1,68 @@
+{
+  "timestamp": "2026-12-27T04:00:27.332626Z",
+  "continued": true,
+  "dream": {
+    "ok": true,
+    "kind": "dream_material",
+    "item": {
+      "id": "flexibility",
+      "kind": "pattern",
+      "title": "Using what is already built",
+      "seed": "The grid has unused capacity if demand can flex. Storage and timing beat building everything new.",
+      "questions": [
+        "What else is overbuilt because we cannot shift when it is used?",
+        "How much abundance is just better timing?"
+      ]
+    },
+    "prompt": "Dream on: Using what is already built. The grid has unused capacity if demand can flex. Storage and timing beat building everything new.",
+    "questions": [
+      "What else is overbuilt because we cannot shift when it is used?",
+      "How much abundance is just better timing?"
+    ]
+  },
+  "dredge": {
+    "ok": true,
+    "kind": "subconscious_dredge",
+    "moment": "waking",
+    "touched": [
+      {
+        "source": "open_problems",
+        "url": "https://unpatentable.org/innovation/",
+        "fetched": true
+      },
+      {
+        "source": "real_problems",
+        "url": "https://realstartupideas.com/",
+        "fetched": true
+      }
+    ],
+    "seeds": [
+      {
+        "title": "Name: Repo Settings Secret Scrub for AI Coding Agents",
+        "seed": "One line: Find agent settings that stored passwords, wipe them from history, rotate keys, and pin ignore rules.",
+        "source": "real_problems",
+        "kind": "dredged",
+        "value": "low",
+        "timestamp": "2026-12-27T04:00:28.907506Z",
+        "metrics": {
+          "clarity": 1.0,
+          "constraint": 0.35,
+          "actionability": 0.25,
+          "specificity": 0.5,
+          "value": 0.542,
+          "pass": false,
+          "threshold": 0.55,
+          "weights": {
+            "clarity": 0.3,
+            "constraint": 0.3,
+            "actionability": 0.25,
+            "specificity": 0.15
+          },
+          "words": 27
+        }
+      }
+    ],
+    "summary": "Subconscious dredged 1 high-value seeds",
+    "metrics_applied": true
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "kind": "five_node_replenishment",
+  "timestamp": "2026-12-27T04:00:27.222743Z",
+  "rounds": 8,
+  "base_weekly_per_store": 100000,
+  "local_lift": 0.07,
+  "final_running_pct": 4.81,
+  "toward_33": false,
+  "history": [
+    {
+      "round": 1,
+      "adopted": {
+        "StoreA": true,
+        "DC": false,
+        "StoreB": false,
+        "StoreC": false,
+        "StoreD": false
+      },
+      "active_stores": 1,
+      "weekly_extra": 7000.0,
+      "cumulative_extra": 7000.0,
+      "running_pct": 1.75
+    },
+    {
+      "round": 2,
+      "adopted": {
+        "StoreA": true,
+        "DC": false,
+        "StoreB": false,
+        "StoreC": false,
+        "StoreD": false
+      },
+      "active_stores": 1,
+      "weekly_extra": 7000.0,
+      "cumulative_extra": 14000.0,
+      "running_pct": 1.75
+    },
+    {
+      "round": 3,
+      "adopted": {
+        "StoreA": true,
+        "DC": false,
+        "StoreB": true,
+        "StoreC": false,
+        "StoreD": false
+      },
+      "active_stores": 2,
+      "weekly_extra": 14000.0,
+      "cumulative_extra": 28000.0,
+      "running_pct": 2.33
+    },
+    {
+      "round": 4,
+      "adopted": {
+        "StoreA": true,
+        "DC": true,
+        "StoreB": true,
+        "StoreC": true,
+        "StoreD": false
+      },
+      "active_stores": 3,
+      "weekly_extra": 21000.0,
+      "cumulative_extra": 49000.0,
+      "running_pct": 3.06
+    },
+    {
+      "round": 5,
+      "adopted": {
+        "StoreA": true,
+        "DC": true,
+        "StoreB": true,
+        "StoreC": true,
+        "StoreD": false
+      },
+      "active_stores": 3,
+      "weekly_extra": 21000.0,
+      "cumulative_extra": 70000.0,
+      "running_pct": 3.5
+    },
+    {
+      "round": 6,
+      "adopted": {
+        "StoreA": true,
+        "DC": true,
+        "StoreB": true,
+        "StoreC": true,
+        "StoreD": true
+      },
+      "active_stores": 4,
+      "weekly_extra": 28000.0,
+      "cumulative_extra": 98000.0,
+      "running_pct": 4.08
+    },
+    {
+      "round": 7,
+      "adopted": {
+        "StoreA": true,
+        "DC": true,
+        "StoreB": true,
+        "StoreC": true,
+        "StoreD": true
+      },
+      "active_stores": 4,
+      "weekly_extra": 28000.0,
+      "cumulative_extra": 126000.0,
+      "running_pct": 4.5
+    },
+    {
+      "round": 8,
+      "adopted": {
+        "StoreA": true,
+        "DC": true,
+        "StoreB": true,
+        "StoreC": true,
+        "StoreD": true
+      },
+      "active_stores": 4,
+      "weekly_extra": 28000.0,
+      "cumulative_extra": 154000.0,
+      "running_pct": 4.81
+    }
+  ],
+  "summary": "After 8 rounds, running lift 4.8% (target 33%). Active stores ended at 4/4."
+}
