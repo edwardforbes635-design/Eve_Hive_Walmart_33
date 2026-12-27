@@ -1,0 +1,47 @@
+{
+  "roles": {
+    "store_manager": [
+      "biggest_dollar_leak",
+      "one_thing_that_helped",
+      "rough_recovery",
+      "would_repeat",
+      "one_sentence_to_copy"
+    ],
+    "coach": [
+      "where_lost_time_or_money",
+      "sequence_or_rule_that_helped",
+      "affected_sales_labor_or_shrink",
+      "easy_for_another_store"
+    ],
+    "dock_lead": [
+      "biggest_delay_or_loss",
+      "handling_or_exception_step",
+      "time_or_dollar_saved",
+      "other_docks_benefit"
+    ],
+    "trucker": [
+      "biggest_waste",
+      "practice_that_helped",
+      "saved_time_or_money",
+      "safe_for_others"
+    ],
+    "security_lead": [
+      "biggest_shrink_or_leak",
+      "check_or_rule_that_cut_it",
+      "rough_dollars",
+      "repeatable"
+    ],
+    "buyer": [
+      "supplier_or_deal_issue",
+      "alternate_or_negotiation_step",
+      "gain_type",
+      "shareable_pattern"
+    ]
+  },
+  "rules": [
+    "answers stay sealed at the originating node",
+    "only high-fitness patterns may be signed and shared",
+    "DNA signature of origin required on any packet",
+    "strand never copied"
+  ]
+}
