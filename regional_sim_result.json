@@ -1,0 +1,138 @@
+{
+  "kind": "regional_compound",
+  "region": "single_region_limited",
+  "timestamp": "2026-12-27T04:05:31.417415Z",
+  "rounds": 10,
+  "stores": 6,
+  "patterns": {
+    "replenishment": 0.08,
+    "shrink": 0.05,
+    "labor": 0.04,
+    "basket": 0.03
+  },
+  "final_running_pct": 7.07,
+  "toward_33": false,
+  "history": [
+    {
+      "round": 1,
+      "active_counts": {
+        "replenishment": 1,
+        "shrink": 0,
+        "labor": 0,
+        "basket": 0
+      },
+      "weekly_extra": 9600.0,
+      "cumulative_extra": 9600.0,
+      "running_pct": 1.33
+    },
+    {
+      "round": 2,
+      "active_counts": {
+        "replenishment": 4,
+        "shrink": 0,
+        "labor": 0,
+        "basket": 0
+      },
+      "weekly_extra": 38400.0,
+      "cumulative_extra": 48000.0,
+      "running_pct": 3.33
+    },
+    {
+      "round": 3,
+      "active_counts": {
+        "replenishment": 6,
+        "shrink": 0,
+        "labor": 0,
+        "basket": 0
+      },
+      "weekly_extra": 57600.0,
+      "cumulative_extra": 105600.0,
+      "running_pct": 4.89
+    },
+    {
+      "round": 4,
+      "active_counts": {
+        "replenishment": 6,
+        "shrink": 0,
+        "labor": 0,
+        "basket": 0
+      },
+      "weekly_extra": 57600.0,
+      "cumulative_extra": 163200.0,
+      "running_pct": 5.67
+    },
+    {
+      "round": 5,
+      "active_counts": {
+        "replenishment": 6,
+        "shrink": 0,
+        "labor": 0,
+        "basket": 0
+      },
+      "weekly_extra": 57600.0,
+      "cumulative_extra": 220800.0,
+      "running_pct": 6.13
+    },
+    {
+      "round": 6,
+      "active_counts": {
+        "replenishment": 6,
+        "shrink": 0,
+        "labor": 0,
+        "basket": 0
+      },
+      "weekly_extra": 57600.0,
+      "cumulative_extra": 278400.0,
+      "running_pct": 6.44
+    },
+    {
+      "round": 7,
+      "active_counts": {
+        "replenishment": 6,
+        "shrink": 0,
+        "labor": 0,
+        "basket": 0
+      },
+      "weekly_extra": 57600.0,
+      "cumulative_extra": 336000.0,
+      "running_pct": 6.67
+    },
+    {
+      "round": 8,
+      "active_counts": {
+        "replenishment": 6,
+        "shrink": 0,
+        "labor": 0,
+        "basket": 0
+      },
+      "weekly_extra": 57600.0,
+      "cumulative_extra": 393600.0,
+      "running_pct": 6.83
+    },
+    {
+      "round": 9,
+      "active_counts": {
+        "replenishment": 6,
+        "shrink": 0,
+        "labor": 0,
+        "basket": 0
+      },
+      "weekly_extra": 57600.0,
+      "cumulative_extra": 451200.0,
+      "running_pct": 6.96
+    },
+    {
+      "round": 10,
+      "active_counts": {
+        "replenishment": 6,
+        "shrink": 0,
+        "labor": 0,
+        "basket": 0
+      },
+      "weekly_extra": 57600.0,
+      "cumulative_extra": 508800.0,
+      "running_pct": 7.07
+    }
+  ],
+  "summary": "Regional (1 DC + 6 stores), 10 rounds, compound patterns \u2192 7.1% running lift."
+}
